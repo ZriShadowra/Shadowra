@@ -1,0 +1,21 @@
+Windows Registry Editor Version 5.00
+
+; =============================================================================
+; shadowra-protocol.reg — Manual registry import for shadowra:// on Windows
+; =============================================================================
+; Import with: regedit /s shadowra-protocol.reg
+; NOTE: Adjust the handler path if you installed to a non-default location.
+
+[HKEY_CLASSES_ROOT\shadowra]
+@="Shadowra Protocol"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\shadowra\DefaultIcon]
+@="C:\\Program Files\\Shadowra\\shadowra-handler.cmd,0"
+
+[HKEY_CLASSES_ROOT\shadowra\shell]
+
+[HKEY_CLASSES_ROOT\shadowra\shell\open]
+
+[HKEY_CLASSES_ROOT\shadowra\shell\open\command]
+@="\"C:\\Program Files\\Shadowra\\shadowra-handler.cmd\" \"%1\""
